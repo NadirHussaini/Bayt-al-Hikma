@@ -1,0 +1,6 @@
+{
+  "name": "Bayt al-Hikma — Classical Muslim Scholars Archive",
+  "description": "An archival catalog, chronological timeline, and subject-matter search engine exploring classical Muslim scholars, their biographies, and foundational works.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
